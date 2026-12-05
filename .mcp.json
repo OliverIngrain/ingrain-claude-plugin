@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ingrain": {
+      "type": "http",
+      "url": "https://app.ingrainlearning.uk/mcp"
+    }
+  }
+}

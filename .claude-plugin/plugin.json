@@ -1,0 +1,12 @@
+{
+  "name": "ingrain-items",
+  "version": "0.1.0",
+  "description": "Turn what you're studying into Ingrain recall items: plan the topics, write one-fact items from good sources, check them, and send them to your Ingrain inbox to approve.",
+  "author": {
+    "name": "Ingrain Learning Ltd",
+    "url": "https://ingrainlearning.uk"
+  },
+  "homepage": "https://ingrainlearning.uk",
+  "license": "Proprietary",
+  "keywords": ["spaced recall", "revision", "study", "items", "Ingrain"]
+}
