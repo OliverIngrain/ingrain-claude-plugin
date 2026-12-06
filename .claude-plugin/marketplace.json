@@ -1,0 +1,7 @@
+{
+  "name": "ingrain-marketplace",
+  "owner": { "name": "Ingrain Learning Ltd" },
+  "plugins": [
+    { "name": "ingrain-items", "source": "./" }
+  ]
+}
