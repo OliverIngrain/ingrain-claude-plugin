@@ -7,6 +7,14 @@
     "url": "https://ingrainlearning.uk"
   },
   "homepage": "https://ingrainlearning.uk",
+  "privacyPolicyUrl": "https://ingrainlearning.uk/privacy",
+  "icon": ".claude-plugin/icon.png",
   "license": "Proprietary",
-  "keywords": ["spaced recall", "revision", "study", "items", "Ingrain"]
+  "keywords": [
+    "spaced recall",
+    "revision",
+    "study",
+    "items",
+    "Ingrain"
+  ]
 }
