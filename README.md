@@ -1,36 +1,40 @@
----
-status: draft
-owner: Engineering and releases
-threads: []
-feeds: AI channel route B (Project files/product/ai-channel-strategy-v1.md, section 0 step 3); Oliver "ok get it built", 5 Dec 2026
-next: Security and Legal review; Oliver's yes before any public repo or directory submission, due 2026-12-12
-updated: 2026-12-05
----
+# Ingrain items: a Claude plugin
 
-# Ingrain items: Claude plugin (local only)
+Turn what you're studying into recall items in [Ingrain](https://ingrainlearning.uk), then practise them with spaced recall in the Ingrain app.
 
-A Claude plugin with one Skill, "Ingrain items", and a reference to Ingrain's connector (`https://app.ingrainlearning.uk/mcp`). The Skill teaches the assistant Ingrain's method: plan the topics with `plan_items`, find sources in a set order, write one-fact items to the published standard, check them with `check_items`, and send them with `add_items` as drafts the learner approves.
+This plugin gives Claude:
 
-**Not published.** No public GitHub repo has been made and nothing has been submitted to any directory: both need Oliver's typed yes (the plugin directory requires a public repo).
+- **The Ingrain connector** (`https://app.ingrainlearning.uk/mcp`). You sign in to your Ingrain account in your browser and tap **Allow**. Claude can then add draft items to your Ingrain inbox and read files you uploaded to Ingrain yourself. Otherwise it can see only how many items are due and how many drafts are waiting. It can't read your items, answers or progress.
+- **The "Ingrain items" skill**, which teaches Claude Ingrain's method: plan the topics, find good sources, write one fact per item with its source, check the items, then send them to you as drafts. Nothing joins your practice until you approve it in Ingrain.
 
-**Licence and repo (Oliver, 5 Dec 2026: "keep it proprietary ill make it a private repo until its ready and secure").** The plugin stays proprietary. Oliver makes a PRIVATE GitHub repo for it himself; it goes public, and to the plugin directory, only when he says it is ready and secure.
+## Who it's for
 
-## Files
+Adults (18+) with an Ingrain account. Ingrain is not available to under-18s through this plugin.
 
-- `.claude-plugin/plugin.json`: the plugin's name, version and description.
-- `.mcp.json`: the Ingrain connector (remote HTTP, OAuth sign-in in the browser).
-- `skills/ingrain-items/SKILL.md`: the Skill.
+## Install
 
-## Depends on the connector-v1-min release
+In Claude Code:
 
-The Skill calls `plan_items`, `check_items` and `get_study_summary`, which are built on branch `connector-v1-min` and not yet live. Until that release, `check_items` and `plan_items` don't exist on the live server. Test the plugin against a local server (below) until then.
+```
+/plugin install <this repository>
+```
 
-## Try it locally
+Then ask, for example: "Make me 10 Ingrain items on the parts of a plant cell." The first time, Claude opens Ingrain so you can sign in and allow the connection.
 
-1. Start the app from the `connector-v1-min` worktree with the fake AI (see that repo's CLAUDE.md, "Run and test").
-2. In Claude Code: `claude --plugin-dir <this folder>`, after changing the URL in `.mcp.json` to the local server's `/mcp` for the test (change it back afterwards).
-3. Ask: "Make me 5 Ingrain items on the parts of a plant cell." Approve the drafts in the local app.
+## Limits
 
-## What's public and what isn't
+An assistant can add up to 250 items a day to an Ingrain account. Which plans include connecting your own AI is shown on [ingrainlearning.uk/individuals](https://ingrainlearning.uk/individuals).
 
-Everything here is meant to be public once Oliver says yes (the item standard is published by design). Nothing here contains Ingrain's scheduling, scoring thresholds, drafting prompts or knowledge-map structure (ai-channel-strategy-v1.md, section 2.4).
+## Privacy
+
+Ingrain's [privacy notice](https://ingrainlearning.uk/privacy) explains what Ingrain does with your data. Your chat with Claude is handled by Anthropic under its own terms and privacy policy.
+
+## Contents
+
+- `.claude-plugin/plugin.json`: the plugin's details.
+- `.mcp.json`: the Ingrain connector.
+- `skills/ingrain-items/SKILL.md`: the skill.
+
+## Licence
+
+Copyright (c) 2026 Ingrain Learning Ltd. All rights reserved. See [LICENSE](LICENSE).
