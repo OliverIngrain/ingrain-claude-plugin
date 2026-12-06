@@ -1,5 +1,6 @@
 {
   "name": "ingrain-items",
+  "displayName": "Ingrain items",
   "version": "0.1.0",
   "description": "Turn what you're studying into Ingrain recall items: plan the topics, write one-fact items from good sources, check them, and send them to your Ingrain inbox to approve.",
   "author": {
@@ -7,7 +8,11 @@
     "url": "https://ingrainlearning.uk"
   },
   "homepage": "https://ingrainlearning.uk",
+  "repository": "https://github.com/OliverIngrain/ingrain-claude-plugin",
+  "documentationUrl": "https://ingrainlearning.uk/individuals/connect-ai",
+  "supportUrl": "https://ingrainlearning.uk/individuals/connect-ai",
   "privacyPolicyUrl": "https://ingrainlearning.uk/privacy",
+  "termsOfServiceUrl": "https://ingrainlearning.uk/individuals/beta-terms",
   "icon": ".claude-plugin/icon.png",
   "license": "Proprietary",
   "keywords": [
